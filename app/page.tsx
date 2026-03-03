@@ -54,7 +54,7 @@ export default function Home() {
               onMouseLeave={(e) => {
                 e.currentTarget.style.boxShadow = '0 4px 16px rgba(178, 58, 72, 0.3)';
               }}>
-              YES 💖
+              YES 
             </button>
 
             {/* NO Button */}
@@ -71,7 +71,7 @@ export default function Home() {
               onMouseLeave={(e) => {
                 e.currentTarget.style.boxShadow = '0 4px 16px rgba(178, 58, 72, 0.3)';
               }}>
-              NO 💔
+              NO 
             </button>
           </div>
         </div>
@@ -130,7 +130,7 @@ export default function Home() {
                 onMouseLeave={(e) => {
                   e.currentTarget.style.boxShadow = '0 4px 16px rgba(178, 58, 72, 0.3)';
                 }}>
-                Okay 😊
+                Okay 
               </button>
 
               {/* Decorative text */}
